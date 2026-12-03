@@ -144,7 +144,7 @@
     10. Sort Colors [[leetcode](https://leetcode.com/problems/sort-colors/description/)] [[gfg](https://www.geeksforgeeks.org/problems/sort-an-array-of-0s-1s-and-2s4231/1)] ⭐️
     11. Trapping Rain Water [[leetcode](https://leetcode.com/problems/trapping-rain-water/description/)] [[code360](https://www.naukri.com/code360/problems/trapping-rainwater_630519)] [[gfg](https://www.geeksforgeeks.org/problems/trapping-rain-water-1587115621/1)] ⭐️
     12. Palindromic Substrings [[leetcode](https://leetcode.com/problems/palindromic-substrings/description/)] [[code360](https://www.naukri.com/code360/problems/palindromic-substrings_630404)] [[gfg](https://www.geeksforgeeks.org/problems/count-palindrome-sub-strings-of-a-string0652/1)] ⭐️
-2. Running from Beginning of 2 Arrays / Merging (7)
+2. Running from Beginning of 2 Arrays / Merging (9)
     1. Merge Strings Alternately [[leetcode](https://leetcode.com/problems/merge-strings-alternately/description/)] [[gfg](https://www.geeksforgeeks.org/problems/merge-two-strings2736/1)]
     2. Is Subsequence [[leetcode](https://leetcode.com/problems/is-subsequence/description/)] [[code360](https://www.naukri.com/code360/problems/is-subsequence_892991)] [[gfg](https://www.geeksforgeeks.org/problems/check-for-subsequence4930/1)]
     3. Merge Two Sorted Arrays [[leetcode](https://leetcode.com/problems/merge-sorted-array/description/)] [[code360](https://www.naukri.com/code360/problems/ninja-and-sorted-arrays_1214628)] ⭐️
@@ -154,7 +154,7 @@
     7. Meeting Scheduler [[leetcode](https://leetcode.com/problems/meeting-scheduler/description/)] [[gfg](https://www.geeksforgeeks.org/problems/earliest-common-slot/1)] ⭐️
     8. Append Characters to String to Make Subsequence [[leetcode](https://leetcode.com/problems/append-characters-to-string-to-make-subsequence/description/)]
     9. Adding Spaces to a String [[leetcode](https://leetcode.com/problems/adding-spaces-to-a-string/description/)]
-3. Slow & Fast Pointer (7)
+3. Slow & Fast Pointer (8)
     1. Remove Element [[leetcode](https://leetcode.com/problems/remove-element/description/)]
     2. Move Zeroes To End [[leetcode](https://leetcode.com/problems/move-zeroes/description/)] [[code360](https://www.naukri.com/code360/problems/interview-shuriken-41-move-zeroes-to-end_240143)] [[gfg](https://www.geeksforgeeks.org/problems/move-all-zeroes-to-end-of-array0751/1)]
     3. Remove Duplicates from Sorted Array [[leetcode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/)] [[code360](https://www.naukri.com/code360/problems/remove-duplicates-from-sorted-array_1102307)] [[gfg](https://www.geeksforgeeks.org/problems/remove-duplicate-elements-from-sorted-array/1)]
@@ -330,7 +330,7 @@
     5. Binary Heap Operations [[gfg](https://www.geeksforgeeks.org/problems/operations-on-binary-min-heap/1)] ⭐️
     6. Does array represent Heap [[gfg](https://www.geeksforgeeks.org/problems/does-array-represent-heap4345/1)]
     7. Convert Min Heap to Max Heap [[code360](https://www.naukri.com/code360/problems/convert-min-heap-to-max-heap_630293)] [[gfg](https://www.geeksforgeeks.org/problems/convert-min-heap-to-max-heap-1666385109/1)] ⭐️
-2. Top K Pattern (12)
+2. Top K Pattern (13)
     1. Kth Smallest Element in an Array [[gfg](https://www.geeksforgeeks.org/problems/kth-smallest-element5635/1)] [[code360](https://www.naukri.com/code360/problems/kth-smallest-element_893056)]
     2. Kth Largest Element in an Array [[leetcode](https://leetcode.com/problems/kth-largest-element-in-an-array/description/)] [[code360](https://www.naukri.com/code360/problems/kth-largest-element-in-the-unsorted-array_893030)]
     3. Kth Largest Element in a Stream [[leetcode](https://leetcode.com/problems/kth-largest-element-in-a-stream/description/)] [[code360](https://www.naukri.com/code360/problems/kthlargestnumber_800301)] [[gfg](https://www.geeksforgeeks.org/problems/kth-largest-element-in-a-stream2220/1)]
@@ -349,11 +349,11 @@
     2. Merge k Sorted Arrays [[code360](https://www.naukri.com/code360/problems/merge-k-sorted-arrays_975379)] [[gfg](https://www.geeksforgeeks.org/problems/merge-k-sorted-arrays/1)]
     3. Find K Pairs with Smallest Sums [[leetcode](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/description/)] [[code360](https://www.naukri.com/code360/problems/find-k-pairs-with-smallest-sums_1381413)] ⭐️
     4. Kth Smallest Element in a Sorted Matrix [[leetcode](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/description/)] [[gfg](https://www.geeksforgeeks.org/problems/kth-element-in-matrix/1)] ⭐️
-4. Minimum number Pattern (5)
+4. Minimum number Pattern (4)
     1. Minimum Cost to connect sticks/ropes [[leetcode](https://leetcode.com/problems/minimum-cost-to-connect-sticks/description/)] [[code360](https://www.naukri.com/code360/problems/minimum-cost-to-connect-sticks_1402396)] [[gfg](https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1)]
-    3. Task Scheduler [[leetcode](https://leetcode.com/problems/task-scheduler/description/)] [[code360](https://www.naukri.com/code360/problems/task-scheduler_1070424)] [[gfg](https://www.geeksforgeeks.org/problems/task-scheduler/0)] ⭐️
-    4. Minimum Number of Refueling Stops [[leetcode](https://leetcode.com/problems/minimum-number-of-refueling-stops/description/)] ⭐️
-    5. Minimum Cost to Hire K Workers [[leetcode](https://leetcode.com/problems/minimum-cost-to-hire-k-workers/description/)] ⭐️
+    2. Task Scheduler [[leetcode](https://leetcode.com/problems/task-scheduler/description/)] [[code360](https://www.naukri.com/code360/problems/task-scheduler_1070424)] [[gfg](https://www.geeksforgeeks.org/problems/task-scheduler/0)] ⭐️
+    3. Minimum Number of Refueling Stops [[leetcode](https://leetcode.com/problems/minimum-number-of-refueling-stops/description/)] ⭐️
+    4. Minimum Cost to Hire K Workers [[leetcode](https://leetcode.com/problems/minimum-cost-to-hire-k-workers/description/)] ⭐️
 5. Two Heaps Pattern (2)
     1. Total Cost to Hire K Workers [[leetcode](https://leetcode.com/problems/total-cost-to-hire-k-workers/description/)] ⭐️
     2. Find Median from Data Stream [[leetcode](https://leetcode.com/problems/find-median-from-data-stream/description/)] [[code360](http://naukri.com/code360/problems/find-median-from-data-stream_6212830)] [[gfg](https://www.geeksforgeeks.org/problems/find-median-in-a-stream-1587115620/1)] ⭐️
