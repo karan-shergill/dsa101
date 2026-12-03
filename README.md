@@ -6,7 +6,7 @@
 
 ## Table of Contents
 
-### **Total Problems: 450**
+### **Total Problems: 452**
 
 | **Topic** | **Problems** | **Patterns** |
 |-------------|----------------|------------------|
@@ -21,7 +21,7 @@
 | [Backtracking](#backtracking-18) | **18** | Generate All Solutions, Constraint Satisfaction |
 | [Dynamic Programming](#dynamic-programming-53) | **53** | Optimization Problems, Counting Problems, Decision Problems |
 | [Trie](#trie-10) | **10** | Prefix Matching, Word Search, Auto-complete |
-| [Graph](#graph-46) | **46** | BFS/DFS Traversal, Shortest Path, Topological Sort |
+| [Graph](#graph-48) | **48** | BFS/DFS Traversal, Shortest Path, Topological Sort |
 | [Greedy](#greedy-13) | **13** | Greedy Choice, Local Optimum |
 | [Intervals](#intervals-17) | **17** | Overlap Detection, Merge, Scheduling |
 | [Matrix](#matrix-8) | **8** | Traversal, Rotation, In-Place Updates, Simulation |
@@ -449,7 +449,7 @@
 9. Remove Sub-Folders from the Filesystem [[leetcode](https://leetcode.com/problems/remove-sub-folders-from-the-filesystem/description/)] ⭐️
 10. Word Search II [[leetcode](https://leetcode.com/problems/word-search-ii/description/)] [[code360](https://www.naukri.com/code360/problems/word-search_630520)] [[gfg](https://www.geeksforgeeks.org/problems/word-search-ii/0)] ⭐️
 
-## Graph (46)
+## Graph (48)
 
 1. BFS (Breadth First Search)
     1. Connected Directed/Undirected Graph [[code](https://onecompiler.com/java/43gy67xg7)] [[code360](https://www.naukri.com/code360/problems/bfs-in-graph_973002)] [[gfg](https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1)]
