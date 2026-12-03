@@ -504,6 +504,7 @@
     2. Path With Minimum Effort [[leetcode](https://leetcode.com/problems/path-with-minimum-effort/description/)] [[code360](https://www.naukri.com/code360/problems/path-with-minimum-effort_1380958)] [[gfg](https://www.geeksforgeeks.org/problems/path-with-minimum-effort/1)] ⭐️
     3. Cheapest flight within K stops [[leetcode](https://leetcode.com/problems/cheapest-flights-within-k-stops/description/)] [[code360](https://www.naukri.com/code360/problems/saving-money_1171195)] [[gfg](https://www.geeksforgeeks.org/problems/cheapest-flights-within-k-stops/1?page=1&sortBy=newest&query=page1sortBynewest)] ⭐️
     4. Network Delay Time [[leetcode](https://leetcode.com/problems/network-delay-time/description/)] [[code360](https://www.naukri.com/code360/problems/network-delay-time_1382215)] [[gfg](https://www.geeksforgeeks.org/problems/network-delay-time/1)]
+    5. Number of Ways to Arrive at Destination [[leetcode](https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/description/)] ⭐️⭐️
 10. Bellman-Ford Algorithm [[gfg](https://www.geeksforgeeks.org/problems/distance-from-the-source-bellman-ford-algorithm/1)]
     1. Negative weight cycle [[gfg](https://www.geeksforgeeks.org/problems/negative-weight-cycle3504/1)]
     2. Cheapest flight within K stops [[leetcode](https://leetcode.com/problems/cheapest-flights-within-k-stops/description/)] [[code360](https://www.naukri.com/code360/problems/saving-money_1171195)] [[gfg](https://www.geeksforgeeks.org/problems/cheapest-flights-within-k-stops/1?page=1&sortBy=newest&query=page1sortBynewest)] ⭐️
